@@ -1,0 +1,273 @@
+/* SMALL SCREENS */
+@media only screen and (max-width: 23.5em) {
+   h2 small {
+    font-size: 1rem;
+  }
+
+    /* INTRO */
+  .intro_con{
+    padding: 2.5rem 1.2rem;
+    height: 28rem;
+
+      .intro_info{
+        text-align: center;
+        margin: auto;
+        transform: translateY(105%);
+        
+        h1 {
+          font-size: 1.7rem;
+        }
+      }
+
+      .intro_info_pic{
+        position:absolute;
+        right: 26.5%;
+        margin: auto;
+        transform: translateY(-110%);
+      }
+  }
+
+  /* OBJECTIVE */
+  .obj_info{
+    padding: 2.5rem 1.2rem;
+    text-align: center;
+  }
+
+  /* EDUCATIONAL BACKGROUND */
+  .edu_con {
+    padding: 2.5rem 0 0.5rem 0;
+
+      h1{
+      font-size: 2.0rem;
+    }
+  }
+
+  /* SEMINAR AND TRAINING EXPERIENCE */
+  .semAndTrain_con {
+    padding: 0 1.2rem 2.5rem;
+    margin-top: -0.2rem;
+
+    h1{
+      font-size: 1.9rem;
+    }
+  }
+
+  /* WORKING EXPERIENCE */
+  .workExp_con {
+    padding: 0 1.2rem 2.5rem;
+    margin-top: -0.2rem;
+
+    h1{
+      font-size: 1.9rem;
+    }
+  }
+
+  /* OUPUT */
+
+  .mainOutputCards {
+      .outputCards {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        flex-wrap:wrap;
+        background-color: #4b5a4b;
+        width: 30rem;
+        margin-inline:1.5rem;
+        border-radius: 0.500rem;
+        border-top-left-radius: 1rem;
+        border-top-right-radius: 1rem;
+        margin-bottom: 2rem;
+
+      }
+
+      .outputImage {
+        width: 328px;
+        height: 344px;
+      }
+  }
+      
+}
+
+@media screen and (max-width: 22.5em) {
+  .outputCon {
+    .outputImage {
+        width: 315px;
+        height: 344px;
+      }
+  }
+}
+
+
+@media screen and (min-width: 24em) {
+  /* INTRO */
+  .intro_con{
+    padding: 2.5rem 1.2rem;
+    height: 28rem;
+
+      .intro_info{
+        text-align: center;
+        margin: auto;
+        transform: translateY(115%);
+        
+        h1 {
+          font-size: 1.7rem;
+        }
+      }
+
+      .intro_info_pic{
+        position:absolute;
+        right: 26.5%;
+        margin: auto;
+        transform: translateY(-110%);
+      }
+  }
+
+    /* OBJECTIVE */
+  .obj_info{
+    padding: 2.5rem 1.2rem;
+    text-align: center;
+  }
+
+    /* EDUCATIONAL BACKGROUND */
+  .edu_con {
+    padding: 2.5rem 1.3rem;
+
+      h1{
+      font-size: 2.0rem;
+    }
+  }
+
+   /* SEMINAR AND TRAINING EXPERIENCE */
+  .semAndTrain_con {
+    padding: 1rem 1.2rem 2.5rem;
+    margin-top: -0.2rem;
+
+    h1{
+      font-size: 1.9rem;
+    }
+  }
+
+    /* WORKING EXPERIENCE */
+  .workExp_con {
+    padding: 0 1.2rem 2.5rem;
+    margin-top: -0.2rem;
+
+    h1{
+      font-size: 1.9rem;
+    }
+  }
+
+    /* OUPUT */
+  .mainOutputCards {
+
+      .outputImage {
+        width: 345px;
+        height: 344px;
+      }
+  }
+
+}
+
+@media screen and (min-width: 25.7em) {
+   /* OUPUT */
+  .mainOutputCards {
+      .outputImage {
+        width: 366px;
+        height: 344px;
+      }
+  }
+}
+
+
+@media screen and (min-width: 48em) {
+  .intro_con {
+      .intro_info{
+        text-align: center;
+        margin: auto;
+        transform: translateY(140%);
+        
+        h1 {
+          font-size: 1.7rem;
+        }
+      }
+
+
+    .intro_info_pic{
+        position:absolute;
+        right: 39%;
+        margin: auto;
+        transform: translateY(-90%);
+      }
+  }
+
+  /* OUPUT */
+  .mainOutputCards {
+      justify-content: center;
+
+
+      .outputImage {
+        width: 480px;
+        height: 344px;
+      }
+  }
+}
+
+@media screen and (min-width: 51.2em) {
+  .skillCon {
+    padding: 0 2rem;
+  }
+
+}
+
+
+@media screen and (min-width: 64em) {
+  /* INTRO */
+  .intro_con{
+       padding: 2.5rem 2.2rem;
+       height: 14rem;
+
+
+      .intro_info{
+        text-align: left;
+        max-width: 39.3rem;
+        margin-left: 0;
+        color: #fff;
+        transform: translateY(0);
+      } 
+
+      .intro_info_pic{
+        position: absolute;
+        right: 0;
+        transform:translateY(-95%);
+      } 
+  }
+
+  /* OBJECTIVE */
+  .obj_info{
+    padding: 2.5rem 2.2rem;
+    text-align: center;
+  }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

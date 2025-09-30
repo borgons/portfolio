@@ -1,0 +1,125 @@
+// STYLES
+
+.mainRoomCards {
+  display: flex;
+  align-items: center;
+  border-radius: 0.5rem;
+  margin-inline: auto;
+  flex-wrap:wrap;
+  gap: 2rem;
+
+
+      .roomCards {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        flex-wrap:wrap;
+        background-color: #4b5a4b;
+        width: 29rem;
+        margin-inline:1.5rem;
+        border-radius: 0.500rem;
+        border-top-left-radius: 1rem;
+        border-top-right-radius: 1rem;
+        margin-bottom: 2rem;
+      }
+
+      .roomHeaders {
+        color: #fff;
+        text-align: left;
+        padding: 1.5rem;
+        font-size: 1.125rem;
+        line-height: 1.75rem;
+        position: absolute;
+        top: 16rem;
+      }
+
+      .roomDescriptions {
+        color: #fff;
+        padding: 1.5rem;
+        position: absolute;
+        top: 18rem;
+      }
+
+      .mainRoomButton {
+        display: flex;
+        justify-content: center;
+      }
+
+      .roomButton {
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+        padding: 1rem;
+        padding-inline: 5rem;
+        padding: 1rem; 
+        color: #fff;
+        border-radius: 0.375rem;
+        text-decoration: none;
+        background-color: var(--primary-color);
+      }
+
+      .roomButton:hover {
+        background-color: var(--secondary-color);
+        text-decoration: underline;
+      }
+
+      .roomImage{
+        border-bottom:  var(--primary-color) 5px solid;
+        border-top-left-radius: 1rem;
+        border-top-right-radius: 1rem;
+        opacity: 0.6;
+        width:463px;
+        height:350px;
+      }
+
+      .roomImage:hover{
+        opacity: 0.9;
+      }
+}
+
+
+// HTML
+
+<div class="mainRoomCards">
+    <!-- Looping of roomCards -->
+      <template v-for="r in rooms" :key="`roomsItems${r.roomHeaders}`">
+        <div id="id" class="roomCards">
+          <NuxtImg 
+              :src="r.images"
+              alt="Rooms"
+              class="roomImage"
+          />
+          <h1 class="roomHeaders">{{r.roomHeaders}}</h1>
+          <small class="roomDescriptions">{{ r.roomDescriptions }}</small>
+          
+          <div class="mainRoomButton">
+            <a href="#mainClientRoom" class="roomButton" id="myModal">
+              Click Now
+            </a>
+          </div>
+          
+        </div>
+      </template>
+  </div>
+
+==========================================================
+
+
+  .roomsCon {
+    width: 100%;
+    background-color: var(--secondary-color);
+    padding-bottom: 3rem;
+
+    .roomsTitle {
+      padding: 2.0rem;
+      text-align: center;
+      font-size: 3rem;
+      font-weight: 700;
+      color: #fff;
+    }
+  }
+
+
+
+
+
+
